@@ -1,0 +1,1 @@
+Several example launch files are available in omnimapper_ros/launch .  We also provide [this](http://cogrob.org/Omnimapper/downloads/one_loop.bag.tar.gz) bag file for testing.
