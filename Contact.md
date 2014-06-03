@@ -1,0 +1,1 @@
+To get help, please feel free to either contact the authors directly, or use our mailing list: [omnimapper@lists.gatech.edu](mailto:omnimapper@lists.gatech.edu) .
