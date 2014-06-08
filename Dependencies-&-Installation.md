@@ -36,6 +36,13 @@ Google Perf Tools
 
 **Version: Hydro**
 
+### pcl_conversions
+
+You'll need the pcl_conversions package from [https://github.com/ros-perception/pcl_conversions/tree/hydro-devel](https://github.com/ros-perception/pcl_conversions/tree/hydro-devel)
+
+
+### OmniMapper ROS
+
 Add the omnimapper/ros directory to your ROS_PACKAGE_PATH:
 `export ROS_PACKAGE_PATH=/home/user/omnimapper/ros/:${ROS_PACKAGE_PATH}`
 
