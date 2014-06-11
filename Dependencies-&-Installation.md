@@ -32,6 +32,15 @@ _Modify to reflect the path to your gtsam directory:_
 Google Perf Tools
 `sudo apt-get install libgoogle-perftools-dev`
 
+### Build OmniMapper
+
+You can now build this package.
+
+* `mkdir build`
+* `cd build`
+* `cmake ..`
+* `make -j4`
+
 ### ROS
 
 **Version: Hydro**
