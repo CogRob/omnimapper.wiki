@@ -39,7 +39,7 @@ You can now build this package.
 
 * `mkdir build`
 * `cd build`
-* `cmake ..`
+* `cmake -DEIGEN_INCLUDE_DIR="~/software/gtsam-3.0.0/gtsam/3rdparty/Eigen" ..`
 * `make -j4`
 
 ### ROS
