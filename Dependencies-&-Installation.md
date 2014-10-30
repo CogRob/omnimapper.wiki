@@ -19,6 +19,7 @@ GTSAM can be obtained from [this website](https://collab.cc.gatech.edu/borg/gtsa
 PCL is available on [github](https://github.com/PointCloudLibrary/pcl/tree/pcl-1.7.1).  Installation instructions are available at [pointclouds.org](www.pointclouds.org) .  Organized edges are only available in the master branch.  [This fork](https://github.com/atrevor/pcl) includes some additional features for planar landmarks.  You will need to build it against GTSAM's version of Eigen, which has some custom patches.
 
 * `git clone https://github.com/PointCloudLibrary/pcl.git`
+* `git checkout tags/pcl-1.7.1`
 * `cd pcl`
 * `mkdir build`
 * `cd build`
