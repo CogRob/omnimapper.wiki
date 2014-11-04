@@ -6,4 +6,6 @@ Welcome to the OmniMapper wiki!
 
 [Examples](https://github.com/CognitiveRobotics/omnimapper/wiki/Examples)
 
+[Tutorial | Running Omnimapper](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-Running-Omnimapper)
+
 [Contact](https://github.com/CognitiveRobotics/omnimapper/wiki/Contact)
