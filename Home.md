@@ -1,6 +1,6 @@
 Welcome to the OmniMapper wiki!
 
-[Dependencies & Installation](https://github.com/CognitiveRobotics/omnimapper/wiki/Dependencies-&-Installation)
+[Installation & Dependencies](https://github.com/CognitiveRobotics/omnimapper/wiki/Installation-&-Dependencies)
 
 [FAQ](https://github.com/CognitiveRobotics/omnimapper/wiki/FAQ)
 
