@@ -1,11 +1,19 @@
-Welcome to the OmniMapper wiki!
+#Welcome to the OmniMapper wiki!
 
-[Installation & Dependencies](https://github.com/CognitiveRobotics/omnimapper/wiki/Installation-&-Dependencies)
+##[Installation & Dependencies](https://github.com/CognitiveRobotics/omnimapper/wiki/Installation-&-Dependencies)
+How to setup Omnimapper on your own system
 
-[FAQ](https://github.com/CognitiveRobotics/omnimapper/wiki/FAQ)
+##[Tutorial | OmniMapper & Docker](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-OmniMapper-&-Docker)
+How to use Linux containers to skip all the build and install hassles
 
-[Examples](https://github.com/CognitiveRobotics/omnimapper/wiki/Examples)
+##[Tutorial | Running Omnimapper](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-Running-Omnimapper)
+How to use OmniMapper with real data
 
-[Tutorial | Running Omnimapper](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-Running-Omnimapper)
+##[Examples](https://github.com/CognitiveRobotics/omnimapper/wiki/Examples)
+Example data to user with OmniMapper
 
-[Contact](https://github.com/CognitiveRobotics/omnimapper/wiki/Contact)
+##[FAQ](https://github.com/CognitiveRobotics/omnimapper/wiki/FAQ)
+A quick rundown on the project
+
+##[Contact](https://github.com/CognitiveRobotics/omnimapper/wiki/Contact)
+How to get in touch with the devs
