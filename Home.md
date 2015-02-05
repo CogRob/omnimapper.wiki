@@ -6,7 +6,7 @@ How to setup Omnimapper on your own system
 ##[Tutorial | OmniMapper & Docker](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-OmniMapper-&-Docker)
 How to use Linux containers to skip all the build and install hassles
 
-##[Tutorial | Running Omnimapper](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-Running-Omnimapper)
+##[Tutorial | Running OmniMapper](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-Running-Omnimapper)
 How to use OmniMapper with real data
 
 ##[Examples](https://github.com/CognitiveRobotics/omnimapper/wiki/Examples)
