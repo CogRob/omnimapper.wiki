@@ -36,8 +36,8 @@ Where by giving the image a distinct tag with your own username will help you di
 We also provide a basic `Makefile` file you can use to quickly build, clone, clean and run cogrob/omnimapper base images in your docker setup:
 * `make build`
  * builds all cogrob/omnimapper images using Dockerfiles locally
-* `make clone`
- * clones all cogrob/omnimapper images from dockerhub
+* `make pull`
+ * pulls all cogrob/omnimapper images from dockerhub
 * `make clean`
  * cleans all cogrob/omnimapper images by removing them from your docker image cache
 * `make bash`
