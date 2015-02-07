@@ -19,7 +19,7 @@ If you don't feel like waiting and have a decent internet connection, often the 
 * `docker pull cogrob/omnimapper-demo`
 
 #### Building Images
-If you want to build the images yourself, perhaps you needed to modify a core dependency, you can do this by using the [build](https://docs.docker.com/reference/commandline/cli/#build) command. The Dockerfiles used to build each image layer for OmniMapper are separated in the `docker` folder at the root project directory. The hierarchy of the image layers are as follows:
+If you want to build the images yourself, perhaps you needed to modify a core dependency, you can do this by using the [build](https://docs.docker.com/reference/commandline/cli/#build) command. The `Dockerfile`s used to build each image layer for OmniMapper are separated in the `docker` folder at the root project directory. The hierarchy of the image layers are as follows:
 * `cogrob/omnimapper-dep`: includes only ros dependencies
  * `cogrob/omnimapper-dev`: additional development dependencies
    * `cogrob/omnimapper-gui`: dependencies for graphical interfaces
@@ -27,15 +27,15 @@ If you want to build the images yourself, perhaps you needed to modify a core de
        * `cogrob/omnimapper-demo`: compiled project and built binaries ready to run
          * `cogrob/omnimapper-nvidia`: optional dependencies for OpenGL + Nvidia hardware acceleration
 
-To build an image yourself, you'll want to build the base image(s) that it may depend from. When running the build command within the same directory as the Dockerfile, the command could look like so:  
+To build an image yourself, you'll want to build the base image(s) that it may depend from. When running the build command within the same directory as the `Dockerfile`, the command could look like so:  
 *`docker build --tag="myusername/omnimapper-custom" .`
 
-Where by giving the image a distinct tag with your own username will help you differentiate it from our images available on DockerHub. **Note** That if you do choose to change an image's tag name, you may want to change the `FROM` field in the Dockerfile respectively for any later images you build using it as a dependant base image.
+Where by giving the image a distinct tag with your own username will help you differentiate it from our images available on DockerHub. **Note** That if you do choose to change an image's tag name, you may want to change the `FROM` field in the `Dockerfile` respectively for any later images you build using it as a dependant base image.
 
 ### Make it Simple
 We also provide a basic `Makefile` file you can use to quickly build, clone, clean and run cogrob/omnimapper base images in your docker setup:
 * `make build`
- * builds all cogrob/omnimapper images using Dockerfiles locally
+ * builds all cogrob/omnimapper images using `Dockerfile`s locally
 * `make pull`
  * pulls all cogrob/omnimapper images from dockerhub
 * `make clean`
@@ -67,7 +67,7 @@ If you happen to get an error about no connected X-server when attempting to run
 	* Exit the container and commit the container to the same tag name. You may want to run Docker's [ps](https://docs.docker.com/reference/commandline/cli/#ps) command with the `--all` flag to find the container id or nick name for that last modified container.
 	* `docker commit <ID> cogrob/omnimapper-demo` Now the next time you spin a container from the image with the same tag name, the issue should be resolved.
 * Rebuild the containers
-	* By modifying the UID and GID specified in the docker file for cogrob/omnimapper-dox, you can achieve the same effect as above. This requires you rebuild the image and all images that where previously built from it. This  obviously takes longer and more patience than the first solution.
+	* By modifying the UID and GID specified in the `Dockerfile` for cogrob/omnimapper-dox, you can achieve the same effect as above. This requires you rebuild the image and all images that where previously built from it. This  obviously takes longer and more patience than the first solution.
 * Or run `xhost +` on the host
 	* This allows any user of any UID to interact with the host's x-server. This of course compromises your host's security and is not recommended.
 
