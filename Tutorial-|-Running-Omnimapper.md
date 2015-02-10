@@ -7,7 +7,7 @@ To start off, open a new terminal session and start a new instance of [roscore](
 
 ## [roslaunch](http://wiki.ros.org/roslaunch)
 Once you have roscore running, open a new terminal session, leaving the previous running, and launch OmniMapper by using one of the provided launch files in OmniMapper source with [roslaunch](http://wiki.ros.org/roslaunch). Note that if your environment variables have been correctly configured, you should be able to tab-auto-complete the roslaunch arguments. More on using writing your own launch files [here](http://wiki.ros.org/ROS/Tutorials/Roslaunch%20tips%20for%20larger%20projects).
-* `roslaunch omnimapper/ omnimapper_jeeves_laser_and_icp.launch`
+* `roslaunch omnimapper_ros omnimapper_jeeves_laser_and_icp.launch`
 [![roslaunch](http://cogrob.org/data/Omnimapper/tutorials/roslaunch.png)](http://cogrob.org/data/Omnimapper/tutorials/roslaunch.png)
 
 ## [rosbag](http://wiki.ros.org/rosbag)
