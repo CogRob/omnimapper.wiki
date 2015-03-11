@@ -9,6 +9,9 @@ How to use Linux containers to skip all the build and install hassles
 ##[Tutorial | Running OmniMapper](https://github.com/CognitiveRobotics/omnimapper/wiki/Tutorial-%7C-Running-Omnimapper)
 How to use OmniMapper with real data
 
+##[Plugin | AprilTags](https://github.com/CognitiveRobotics/omnimapper/wiki/Plugin-%7C-AprilTags)
+How to use OmniMapper with AprilTags
+
 ##[Examples](https://github.com/CognitiveRobotics/omnimapper/wiki/Examples)
 Example data to user with OmniMapper
 
