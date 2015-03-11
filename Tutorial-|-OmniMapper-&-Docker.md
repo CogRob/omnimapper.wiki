@@ -1,6 +1,9 @@
 ## Get Up and Running
 In this tutorial we'll go through the steps in using Omnimapper with Docker. Docker is popular tool used to containerize application and software for development and distribution. We'll use it here as a method of simplifying our development setup that can be a barrier of entry for new users and developers of this complex project.
 
+### [ROS Docker Demo Video](http://www.youtube.com/watch?v=djLKmDMsdxM)
+[![ROS Docker Demo](http://img.youtube.com/vi/djLKmDMsdxM/0.jpg)](http://www.youtube.com/watch?v=djLKmDMsdxM)
+
 ### [Docker](https://www.docker.com/)
 [![Docker](https://d3oypxn00j2a10.cloudfront.net/0.13.0/images/pages/brand_guidelines/small_h-dark.png)](https://www.docker.com/)
 
