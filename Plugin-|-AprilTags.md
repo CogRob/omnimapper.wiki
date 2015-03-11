@@ -28,4 +28,4 @@ Included in the repo are launch and rviz files using OpenNI as a simple demo usi
 
 * Support non unique tag IDs though loop closer thresholds
 * Support both point3 or pose3 based symbols for tag landmarks
-* Support projection factors using the reported corners of the tags
+* Support projection factors using the reported corners of the tags in the image plane
