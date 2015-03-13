@@ -79,7 +79,7 @@ The Nvidia image is optional and is commented out by default in the make file as
 
 * First un-comment the relevant lines in the make for nvidia image
 * Then run the `build.sh` script in the nvidia folder to download the same nvida drivers as used by your host into the same directory. You can then run `make build` in the docker directory to build the nvidia image using the demo image already on your system.
-* Finally, adjust the last few `--device` lines/arguments in the `run.sh` inside the nvidia folder to reflect your hardware, as you'll need to mount the correct paths of the card(s) to the container. You can run `ls -la /dev | grep nvidia` to find all of your Nvidia devices. This just uses the same `run.sh` script instead to run containers using the `cogrob/omnimapper-nvidia` image. Again, you can also visit the the references bellow for more details
+* Finally, adjust the last few `--device` lines/arguments in the `run.sh` inside the nvidia folder to reflect your hardware, as you'll need to mount the correct paths of the card(s) to the container. You can run `ls -la /dev | grep nvidia` to find all of your Nvidia devices. Then just use this `run.sh` script instead to run containers using the `cogrob/omnimapper-nvidia` image. Again, you can also visit the the references bellow for more details
 
 ## References
 * [Gernot Klingler](http://gernotklingler.com/blog/) and his detailed post: [How docker replaced my virtual machines and chroots](http://gernotklingler.com/blog/docker-replaced-virtual-machines-chroots/), a guide in how to enable a container to connect to an x-server and graphical hardware acceleration.
