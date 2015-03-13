@@ -1,15 +1,15 @@
 # AprilTag Plugin
-This plugin enables support for incorporating AprilTag measurements or similar fiducial landmarks into the OmniMapper framework. This allows users to a easy method to generate landmarks plus between-factors and subsequently commit the information into the rest of the mapping framework.
+This plugin enables support for incorporating AprilTag measurements or similar fiducial landmarks into the OmniMapper framework. This gives users an easy method to generate landmarks with between-factors and subsequently commit the information into the rest of the mapping framework.
 
 ### [OmniMapper AprilTags Plugin Demo Video](http://www.youtube.com/watch?v=I1gzb32ube4)
 [![ROS Docker Demo Video](http://img.youtube.com/vi/I1gzb32ube4/0.jpg)](http://www.youtube.com/watch?v=I1gzb32ube4)
 
 ## Dependencies
 This plugin relies on the ROS wrapper for the Apriltags visual fiducial tracker:  
-[personalrobotics/apriltags](https://github.com/personalrobotics/apriltags)
+[**personalrobotics/apriltags**](https://github.com/personalrobotics/apriltags)
 
 And subsequently the C++ port of the AprilTags library, using OpenCV (and optionally, CGAL):  
-[swatbotics/apriltags-cpp](https://github.com/swatbotics/apriltags-cpp)
+[**swatbotics/apriltags-cpp**](https://github.com/swatbotics/apriltags-cpp)
 
 See these repos directly for installation and usage documentation.
 As a side note, any other fiducial tracking tracking method could also be easily supported through small modifications given that the fiducial tracking supports a similar detections [message type](https://github.com/personalrobotics/apriltags/tree/master/msg). 
