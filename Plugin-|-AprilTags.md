@@ -1,5 +1,5 @@
 # AprilTag Plugin
-This plugin enables support for incorporating using AprilTag measurements or similar fiducial landmarks into the OmniMapper framework. This allows users to a easy method to generate landmarks plus between-factors and subsequently commit the information into the rest of the mapping framework.
+This plugin enables support for incorporating AprilTag measurements or similar fiducial landmarks into the OmniMapper framework. This allows users to a easy method to generate landmarks plus between-factors and subsequently commit the information into the rest of the mapping framework.
 
 ### [OmniMapper AprilTags Plugin Demo Video](http://www.youtube.com/watch?v=I1gzb32ube4)
 [![ROS Docker Demo Video](http://img.youtube.com/vi/I1gzb32ube4/0.jpg)](http://www.youtube.com/watch?v=I1gzb32ube4)
