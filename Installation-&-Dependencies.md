@@ -1,3 +1,5 @@
+NOTE: These installation instructions are deprecated and will be removed soon. Please follow the new instructions in the [README](https://github.com/CogRob/omnimapper/blob/master/README.md). 
+
 ## Dependencies
 
 ### [Ubuntu](http://www.ubuntu.com/)  
